@@ -1,0 +1,85 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Thammasan, Nattapong": {},
+    "Poel, Mannes": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.4121/14453556.v1",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.3389/fcomp.2021.661466",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001495",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001495",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "funding_references": [
+    {
+      "funder_name": "European Regional Development Fund"
+    },
+    {
+      "funder_name": "Nederlandse Organisatie voor Wetenschappelijk Onderzoek"
+    },
+    {
+      "funder_name": "Netherlands Organisation for Scientific Research",
+      "award_number": "400.17.602"
+    }
+  ],
+  "title": "Data underlying the publication \"Exploring the Brain Activity Related to Missing Penalty Kicks: An fNIRS Study\"",
+  "license": "CC0-1.0",
+  "dataset_type": "derivative",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "resource_type_specific": "fNIRS Dataset",
+  "sizes": [
+    "90.24 MB (66 files)"
+  ],
+  "formats": [
+    ".html",
+    ".json",
+    ".md",
+    ".snirf",
+    ".tsv"
+  ],
+  "description": "This dataset contains fNIRS recordings from 22 participants performing a penalty kick task, collected to investigate brain activity related to missing penalty kicks. Data were recorded with an Artinis Brite 24 system at 10 Hz and consist of oxygenated and deoxygenated haemoglobin concentration changes. This is a BIDS-NIRS (SNIRF) conversion of the original 4TU.ResearchData release.",
+  "methods_description": "Hemodynamic responses (HbO and HbR) were recorded from 18 transmitter-receiver channels using an Artinis Brite 24 (OxySoft) at a 10 Hz sampling rate with wavelengths of 760 and 850 nm. Participants were experienced and inexperienced soccer players performing penalty kicks over multiple rounds. The released signals were band-pass filtered (fifth-order Butterworth, 0.02-0.5 Hz) according to the associated paper.",
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "penalty kick"
+    },
+    {
+      "term": "soccer"
+    },
+    {
+      "term": "hemodynamic response"
+    },
+    {
+      "term": "sport anxiety"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    }
+  ],
+  "source_hash": "2675cfaf014f79f05e7ba14aec58f26d6726af9c86c7ebce84ca48995803bc65"
+}
