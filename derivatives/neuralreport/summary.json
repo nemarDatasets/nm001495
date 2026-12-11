@@ -1,0 +1,8 @@
+{
+  "qc_passed": true,
+  "dataset_title": "Data underlying the publication \"Exploring the Brain Activity Related to Missing Penalty Kicks: An fNIRS Study\"",
+  "modality": "nirs",
+  "n_subjects": 22,
+  "n_recordings": 65,
+  "recording_hours": 8.1755
+}
