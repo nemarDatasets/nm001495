@@ -1,0 +1,44 @@
+{
+  "Name": "Data underlying the publication \"Exploring the Brain Activity Related to Missing Penalty Kicks: An fNIRS Study\"",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "derivative",
+  "License": "CC0-1.0",
+  "Authors": [
+    "Thammasan, Nattapong",
+    "Poel, Mannes"
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.4121/14453556.v1",
+    "https://data.4tu.nl/articles/dataset/Data_underlying_the_publication_Exploring_the_Brain_Activity_Related_to_Missing_Penalty_Kicks_An_fNIRS_Study_/14453556/1",
+    "https://doi.org/10.3389/fcomp.2021.661466"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "Depositor processing (as released)",
+      "Description": "The release holds oxygenated haemoglobin (HbO) and deoxygenated haemoglobin (HbR) concentration changes and no measured light intensities; this copy converts the released values unchanged. The associated paper (text copy in sourcedata/paper/10.3389_fcomp.2021.661466.txt) says: \"Signal Pre-processing The acquired fNIRS signals were ﬁrst preprocessed by applying a ﬁfth-order Butterworth bandpass ﬁlter between 0.02 and 0.5 H z to get rid of physiological noises and drift in optical data (Kamran et al., 2018).\" Whether further processing steps described in the paper (for example filtering, detrending or motion correction) were applied to the released files is not stated by the source, unless noted elsewhere in this README. Source format as read by the converter: signal tables."
+    },
+    {
+      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
+      "Version": "b6b035660b",
+      "CodeURL": "https://github.com/nemarDatasets/nm000915/tree/main/code",
+      "Description": "Conversion of the public release to BIDS-NIRS"
+    }
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://data.4tu.nl/articles/dataset/Data_underlying_the_publication_Exploring_the_Brain_Activity_Related_to_Missing_Penalty_Kicks_An_fNIRS_Study_/14453556/1",
+      "DOI": "10.4121/14453556.v1",
+      "Version": "1"
+    }
+  ],
+  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.3389/fcomp.2021.661466).",
+  "EthicsApprovals": [
+    "The experiment has been approved by the ethics committee of the EEMCS faculty of the University of Twente (reference number: RP 2020-118)."
+  ],
+  "Funding": [
+    "Netherlands Organisation for Scientific Research, 400.17.602",
+    "European Regional Development Fund",
+    "Nederlandse Organisatie voor Wetenschappelijk Onderzoek"
+  ],
+  "Version": "1.0.0"
+}

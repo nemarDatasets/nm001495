@@ -1,0 +1,38 @@
+{
+  "onset": {
+    "Description": "Onset of the event relative to the first sample of the SNIRF time vector (SNIRF stim onsets minus time[0])",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Duration of the event; n/a when the source marks onsets only",
+    "Units": "s"
+  },
+  "trial_type": {
+    "Description": "Condition / stimulus name as stored in the source file (SNIRF stim name, Homer CondNames or condition index, NIRx trigger code)",
+    "Levels": {
+      "D1": "meaning not stated in the source",
+      "D2": "meaning not stated in the source",
+      "G1": "executing penalty kick 1 (kick signal)",
+      "G2": "executing penalty kick 2 (kick signal)",
+      "G3": "executing penalty kick 3 (kick signal)",
+      "G4": "executing penalty kick 4 (kick signal)",
+      "G5": "executing penalty kick 5 (kick signal)",
+      "G6": "meaning not stated in the source",
+      "P1": "preparation (standing still) before penalty kick 1",
+      "P2": "preparation (standing still) before penalty kick 2",
+      "P3": "preparation (standing still) before penalty kick 3",
+      "P4": "preparation (standing still) before penalty kick 4",
+      "P5": "preparation (standing still) before penalty kick 5",
+      "P6": "meaning not stated in the source",
+      "R1": "resting",
+      "S1": "stop after penalty kick 1",
+      "S2": "stop after penalty kick 2",
+      "S3": "stop after penalty kick 3",
+      "S4": "stop after penalty kick 4",
+      "S5": "stop after penalty kick 5"
+    }
+  },
+  "value": {
+    "Description": "Stimulus amplitude / marker value as stored in the source file"
+  }
+}
