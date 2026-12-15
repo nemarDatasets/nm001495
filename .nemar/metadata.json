@@ -1,10 +1,37 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Data underlying the publication \"Exploring the Brain Activity Related to Missing Penalty Kicks: An fNIRS Study\"",
+  "description": "This dataset contains fNIRS recordings from 22 soccer players performing penalty kicks, recorded with an Artinis Brite 24 system at 10 Hz. It provides oxygenated and deoxygenated haemoglobin concentration changes across 18 channels over 65 recordings. The data were collected to explore brain activity related to missing penalty kicks and are a BIDS-NIRS (SNIRF) conversion of the original 4TU.ResearchData release.",
+  "methods_description": "Hemodynamic responses were recorded with an Artinis Brite 24 (OxySoft) fNIRS system (wavelengths 760 and 850 nm, 18 transmitter-receiver channels) at a 10 Hz sampling rate while participants, both experienced and inexperienced soccer players, took penalty kicks. The released HbO and HbR values were converted unchanged to SNIRF, with event markers converted to stimulus groups.",
+  "license": "CC0-1.0",
+  "dataset_type": "derivative",
   "authors": {
     "Thammasan, Nattapong": {},
     "Poel, Mannes": {}
   },
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "penalty kick"
+    },
+    {
+      "term": "soccer"
+    },
+    {
+      "term": "hemoglobin"
+    },
+    {
+      "term": "sport anxiety"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.4121/14453556.v1",
@@ -39,14 +66,11 @@
       "award_number": "400.17.602"
     }
   ],
-  "title": "Data underlying the publication \"Exploring the Brain Activity Related to Missing Penalty Kicks: An fNIRS Study\"",
-  "license": "CC0-1.0",
-  "dataset_type": "derivative",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
   "modalities": [
     "nirs"
   ],
-  "resource_type_specific": "fNIRS Dataset",
   "sizes": [
     "90.24 MB (66 files)"
   ],
@@ -56,30 +80,6 @@
     ".md",
     ".snirf",
     ".tsv"
-  ],
-  "description": "This dataset contains fNIRS recordings from 22 participants performing a penalty kick task, collected to investigate brain activity related to missing penalty kicks. Data were recorded with an Artinis Brite 24 system at 10 Hz and consist of oxygenated and deoxygenated haemoglobin concentration changes. This is a BIDS-NIRS (SNIRF) conversion of the original 4TU.ResearchData release.",
-  "methods_description": "Hemodynamic responses (HbO and HbR) were recorded from 18 transmitter-receiver channels using an Artinis Brite 24 (OxySoft) at a 10 Hz sampling rate with wavelengths of 760 and 850 nm. Participants were experienced and inexperienced soccer players performing penalty kicks over multiple rounds. The released signals were band-pass filtered (fifth-order Butterworth, 0.02-0.5 Hz) according to the associated paper.",
-  "keywords": [
-    {
-      "term": "fNIRS"
-    },
-    {
-      "term": "penalty kick"
-    },
-    {
-      "term": "soccer"
-    },
-    {
-      "term": "hemodynamic response"
-    },
-    {
-      "term": "sport anxiety"
-    },
-    {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    }
   ],
   "source_hash": "2675cfaf014f79f05e7ba14aec58f26d6726af9c86c7ebce84ca48995803bc65"
 }
