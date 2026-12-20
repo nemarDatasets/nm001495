@@ -1,8 +1,10 @@
+1.0.4	2026-12-20
+	- Add the official NEMAR CC0-1.0 LICENSE file; state 36 channels per SNIRF recording (18 source-detector pairs x HbO/HbR) in the README; add a directory layout section; document derivatives/neuralreport/; fix the "from from", "preserving BIDS structure" and "conversion is preserving" phrasing; remove the empty README heading; remove the private converter repo path and commit hash from GeneratedBy; bump Version to 1.0.4.
 1.0.3	2026-12-20
-  - Remove absent MATCH.md and sourcedata/paper/*.txt references, remove empty README heading, remove private nm000915 CodeURL/Version from GeneratedBy, and pin SourceDatasets[0].Version.
+	- Remove absent MATCH.md and sourcedata/paper/*.txt references, remove empty README heading, remove private nm000915 CodeURL/Version from GeneratedBy, and pin SourceDatasets[0].Version.
 
-1.0.1 2026-12-16
-  - Proactive QC metadata & LICENSE/README hygiene.
+1.0.1	2026-12-16
+	- Proactive QC metadata & LICENSE/README hygiene.
 
 1.0.0	2026-12-15
-  - Clean-history BIDS release with scrubbed recording headers, regular-Git NeuralReport QC, and verified SourceDatasets/EthicsApprovals.
+	- Clean-history BIDS release with scrubbed recording headers, regular-Git NeuralReport QC, and verified SourceDatasets/EthicsApprovals.

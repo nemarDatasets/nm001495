@@ -11,7 +11,7 @@ NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SN
 
 ## Citation and contact
 
-Thammasan, Nattapong, Poel, Mannes. "Data underlying the publication "Exploring the Brain Activity Related to Missing Penalty Kicks: An fNIRS Study"". https://data.4tu.nl/articles/dataset/Data_underlying_the_publication_Exploring_the_Brain_Activity_Related_to_Missing_Penalty_Kicks_An_fNIRS_Study_/14453556/1. This deposit is a preserving BIDS structure BIDS conversion of that release.
+Thammasan, Nattapong, Poel, Mannes. "Data underlying the publication "Exploring the Brain Activity Related to Missing Penalty Kicks: An fNIRS Study"". https://data.4tu.nl/articles/dataset/Data_underlying_the_publication_Exploring_the_Brain_Activity_Related_to_Missing_Penalty_Kicks_An_fNIRS_Study_/14453556/1. This deposit is a BIDS-NIRS derivative conversion of that release.
 
 ## Source
 
@@ -27,12 +27,49 @@ Thammasan, Nattapong, Poel, Mannes. "Data underlying the publication "Exploring 
 ## Licence and ethics status (2026-12-01)
 
 - Licence recorded for this deposit: CC0-1.0 (matching the open licence stated by the source record).
-- Ethics approvals recorded in dataset_description.json: The experiment has been approved by the ethics committee of the EEMCS faculty of the University of Twente (reference number: RP 2020-118)..
+- Ethics approvals recorded in dataset_description.json: The experiment has been approved by the ethics committee of the EEMCS faculty of the University of Twente (reference number: RP 2020-118).
 
 
 ## At a glance
 
-- 22 participant(s); 65 SNIRF recording(s); task(s): penaltykick; device (sidecar): Artinis Brite 24; sampling 10.0 Hz (conversion is preserving BIDS structure; details in Conversion below).
+- 22 participant(s); 0 session subdirectories; 65 SNIRF recording(s); 36 channels per recording (18 transmitter-receiver source-detector pairs x 2 hemoglobin chromophores, HbO and HbR); task(s): penaltykick; device (sidecar): Artinis Brite 24; sampling 10.0 Hz (conversion preserves the released HbO/HbR values; details in Conversion below).
+
+## Directory layout
+
+Files on disk in this copy (checked with `ls` and `find`; no other files are included):
+
+```
+README.md
+CHANGES
+LICENSE
+dataset_description.json
+participants.tsv
+participants.json
+task-penaltykick_events.json
+.bidsignore
+.gitattributes
+.gitignore
+sub-01/ ... sub-22/
+  nirs/
+    sub-XX_coordsystem.json
+    sub-XX_optodes.tsv
+    sub-XX_task-penaltykick_run-N_nirs.snirf
+    sub-XX_task-penaltykick_run-N_nirs.json
+    sub-XX_task-penaltykick_run-N_channels.tsv
+    sub-XX_task-penaltykick_run-N_events.tsv
+derivatives/neuralreport/
+  README.md
+  dataset_description.json
+  summary.json
+  report.html
+.nemar/metadata.json          NEMAR platform metadata (listed in .bidsignore)
+.github/workflows/            NEMAR CI workflows (bids-validation.yml, pr-merge.yml, version-check.yml)
+```
+
+- There are no session subdirectories and no `*_scans.tsv` files.
+- 65 runs in total: 22 subjects with runs 1 to 3, except `sub-12`, which has runs 2 and 3 only.
+- Every run has one `_nirs.snirf`, one `_nirs.json`, one `_channels.tsv` and one `_events.tsv`. Every subject has one `_coordsystem.json` and one `_optodes.tsv`; none of the optode files holds positions.
+- There is no `sourcedata/` and no `code/` directory in this copy.
 
 ## Contents of this copy
 
@@ -56,7 +93,7 @@ Thammasan, Nattapong, Poel, Mannes. "Data underlying the publication "Exploring 
 - OxySoft data exported to csv by the depositors (one file per participant and round, PXX_RYY.csv): a header row with the column numbers 1..38, then one row per sample at 10 Hz; column 1 sample number, columns 2-37 HHb/O2Hb of 18 transmitter-receiver channels (MetaData.xlsx legend), column 38 event marker text. The release holds two files named MetaData.xlsx; the 11713-byte version (used here) equals the 10278-byte one plus an 'Event Labels' block.
 - Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-file -> BIDS mapping is kept by the depositor and not included.
 - No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
-- Notes from the readers: probe wavelengths [760.0, 850.0] nm (hemoglobin-only source file) from from the device specification, not the dataset (https://alivelearn.net/wp-content/uploads/2020/04/Brite-Leaflet-1.pdf (Artinis Brite Leaflet rev. 1902)); source/detector of each column as stated by the release (MetaData.xlsx legend 'Rx<n> - Tx<m>' per column (transmitter = source, receiver = detector); channel k of the article = the k-th Rx-Tx pair in column order (README column-to-channel list)); time = sample index / 10 Hz (MetaData.xlsx 'Data file sample rate 10 Hz' and 'Export sample rate 10 Hz'; README 'at a sampling rate of 10 Hz').
+- Notes from the readers: probe wavelengths [760.0, 850.0] nm (hemoglobin-only source file) from the device specification, not the dataset (https://alivelearn.net/wp-content/uploads/2020/04/Brite-Leaflet-1.pdf (Artinis Brite Leaflet rev. 1902)); source/detector of each column as stated by the release (MetaData.xlsx legend 'Rx<n> - Tx<m>' per column (transmitter = source, receiver = detector); channel k of the article = the k-th Rx-Tx pair in column order (README column-to-channel list)); time = sample index / 10 Hz (MetaData.xlsx 'Data file sample rate 10 Hz' and 'Export sample rate 10 Hz'; README 'at a sampling rate of 10 Hz').
 
 ## Data provenance
 
@@ -90,9 +127,13 @@ Acquisition facts that the recording files do not state, with where each value c
 ## Events
 
 - 1109 events over all runs, one events.tsv per run with events; trial_type is the stimulus name in the source file.
-- events.tsv rows come from the marker column (column 38) of each file, onset at the marker sample, duration n/a. MetaData.xlsx 'Event Labels': R1 = Resting, Pn = Preparation n, Gn = Executing penalty kick n, Sn = Stop n (n = kick 1..5; the recommendation is to use G1..G5 as the kick time point signalled by the whistle). D1 (66 files, about 30 s after R1) and D2 (once, P7_R1) are not described by the release. Two files hold a sixth kick (P6/G6 in P1_R3 and P3_R3), and in P7_R1 the codes are shifted (D2 where G1 is expected, G1..G4 after P2..P5).
+- events.tsv rows come from the marker column (column 38) of each file, onset at the marker sample, duration n/a. MetaData.xlsx 'Event Labels': R1 = Resting, Pn = Preparation n, Gn = Executing penalty kick n, Sn = Stop n (n = kick 1..5; the recommendation is to use G1..G5 as the kick time point signalled by the whistle). D1 (65 files; onset 25.3 to 54.7 s after R1; 56 of 65 between 30.2 and 31.9 s) and D2 (once, P7_R1) are not described by the release. Two files hold a sixth kick (P6/G6 in P1_R3 and P3_R3), and in P7_R1 the codes are shifted (D2 where G1 is expected, G1..G4 after P2..P5).
 
-## Source data, code and quality checks (version 1.0.1)
+## Source data, code and quality checks
+
+- No `sourcedata/` or `code/` directory is included in this copy. The original 4TU files are not redeposited here; they remain at the source DOI above.
+- `derivatives/neuralreport/` holds the NeuralReport quality-control output for this copy (generated 2026-12-16): `README.md`, `dataset_description.json`, `summary.json` and `report.html`. Recorded result: QC status PASSED; tier light; 22 subjects; 65 of 65 recordings loaded; 8.1755 recording hours; sampling 10.0 Hz; 36 channels in every recording; bad channel fraction 0.109; no corrupt, all-NaN or flatline recordings.
+- In that run the stimulus extractor was unavailable (the optional `spacy` package was not installed), so the check fell back to metadata and timeline QC. Its verdict is `no_signal_check`: it is not an analysis of the fNIRS signals.
 
 
 ## Paper and verification
