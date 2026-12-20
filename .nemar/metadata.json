@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Data underlying the publication \"Exploring the Brain Activity Related to Missing Penalty Kicks: An fNIRS Study\"",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 22 participants performing a soccer penalty-kick task. It includes oxygenated and deoxygenated haemoglobin concentration changes recorded at 10 Hz with an Artinis Brite 24 system, and it supports investigation of the brain activity related to missing penalty kicks. This copy is a BIDS-NIRS (SNIRF) conversion of the public 4TU.ResearchData release, with values unchanged from the original.",
-  "methods_description": "Haemodynamic responses (HbO and HbR) were recorded with an Artinis Brite 24 fNIRS system (OxySoft, 18 transmitter-receiver channels, 760 and 850 nm wavelengths) at a sampling rate of 10 Hz while participants took penalty kicks. The depositors exported the data to CSV files, one per participant and round, with event markers. The released values were converted to SNIRF without filtering, resampling or rescaling.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 22 participants performing a soccer penalty kick task. It includes oxygenated and deoxygenated haemoglobin concentration changes recorded at 10 Hz with an Artinis Brite 24 system. The data underlie a study of brain activity related to missing penalty kicks, and are provided here as a BIDS-NIRS (SNIRF) derivative conversion of the 4TU.ResearchData release.",
+  "methods_description": "Hemoglobin concentration changes (HbO and HbR) were recorded from 18 transmitter-receiver channels using an Artinis Brite 24 (OxySoft) at 10 Hz, with nominal wavelengths of 760 and 850 nm. Participants, both experienced and inexperienced soccer players, performed penalty kicks across multiple rounds. The depositors exported the data to CSV files, which were converted to SNIRF without filtering, resampling, or rescaling.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -15,19 +15,21 @@
       "term": "fNIRS"
     },
     {
-      "term": "near-infrared spectroscopy"
-    },
-    {
       "term": "penalty kick"
     },
     {
       "term": "soccer"
     },
     {
-      "term": "anxiety"
+      "term": "hemodynamic response"
     },
     {
-      "term": "hemoglobin"
+      "term": "sport anxiety"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -80,5 +82,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "a8353fe07ccdbba6b03cb52bfdf57a82c4683e44eca7181877132e4f10464d01"
+  "source_hash": "07f57112b4f8852d55155baaa1befc2fff509f6e61a0b73a2fa3ca07c3b5e3a2"
 }
