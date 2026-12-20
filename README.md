@@ -69,7 +69,7 @@ derivatives/neuralreport/
 - There are no session subdirectories and no `*_scans.tsv` files.
 - 65 runs in total: 22 subjects with runs 1 to 3, except `sub-12`, which has runs 2 and 3 only.
 - Every run has one `_nirs.snirf`, one `_nirs.json`, one `_channels.tsv` and one `_events.tsv`. Every subject has one `_coordsystem.json` and one `_optodes.tsv`; none of the optode files holds positions.
-- There is no `sourcedata/` and no `code/` directory in this copy.
+- There is no `sourcedata` and no `code` directory in this copy.
 
 ## Contents of this copy
 
@@ -131,7 +131,7 @@ Acquisition facts that the recording files do not state, with where each value c
 
 ## Source data, code and quality checks
 
-- No `sourcedata/` or `code/` directory is included in this copy. The original 4TU files are not redeposited here; they remain at the source DOI above.
+- No `sourcedata` or `code` directory is included in this copy. The original 4TU files are not redeposited here; they remain at the source DOI above.
 - `derivatives/neuralreport/` holds the NeuralReport quality-control output for this copy (generated 2026-12-16): `README.md`, `dataset_description.json`, `summary.json` and `report.html`. Recorded result: QC status PASSED; tier light; 22 subjects; 65 of 65 recordings loaded; 8.1755 recording hours; sampling 10.0 Hz; 36 channels in every recording; bad channel fraction 0.109; no corrupt, all-NaN or flatline recordings.
 - In that run the stimulus extractor was unavailable (the optional `spacy` package was not installed), so the check fell back to metadata and timeline QC. Its verdict is `no_signal_check`: it is not an analysis of the fNIRS signals.
 
