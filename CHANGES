@@ -1,3 +1,6 @@
+1.0.3	2026-12-20
+  - Remove absent MATCH.md and sourcedata/paper/*.txt references, remove empty README heading, remove private nm000915 CodeURL/Version from GeneratedBy, and pin SourceDatasets[0].Version.
+
 1.0.1 2026-12-16
   - Proactive QC metadata & LICENSE/README hygiene.
 

@@ -15,12 +15,11 @@
   "GeneratedBy": [
     {
       "Name": "Depositor processing (as released)",
-      "Description": "The release holds oxygenated haemoglobin (HbO) and deoxygenated haemoglobin (HbR) concentration changes and no measured light intensities; this copy converts the released values unchanged. The associated paper (text copy in sourcedata/paper/10.3389_fcomp.2021.661466.txt) says: \"Signal Pre-processing The acquired fNIRS signals were \ufb01rst preprocessed by applying a \ufb01fth-order Butterworth bandpass \ufb01lter between 0.02 and 0.5 H z to get rid of physiological noises and drift in optical data (Kamran et al., 2018).\" Whether further processing steps described in the paper (for example filtering, detrending or motion correction) were applied to the released files is not stated by the source, unless noted elsewhere in this README. Source format as read by the converter: signal tables."
+      "Description": "The release holds oxygenated haemoglobin (HbO) and deoxygenated haemoglobin (HbR) concentration changes and no measured light intensities; this copy converts the released values unchanged. The associated paper (text copy in the associated paper) says: \"Signal Pre-processing The acquired fNIRS signals were \ufb01rst preprocessed by applying a \ufb01fth-order Butterworth bandpass \ufb01lter between 0.02 and 0.5 H z to get rid of physiological noises and drift in optical data (Kamran et al., 2018).\" Whether further processing steps described in the paper (for example filtering, detrending or motion correction) were applied to the released files is not stated by the source, unless noted elsewhere in this README. Source format as read by the converter: signal tables."
     },
     {
       "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
       "Version": "b6b035660b",
-      "CodeURL": "https://github.com/nemarDatasets/nm000915/tree/main/code",
       "Description": "Conversion of the public release to BIDS-NIRS"
     }
   ],
@@ -28,7 +27,7 @@
     {
       "URL": "https://data.4tu.nl/articles/dataset/Data_underlying_the_publication_Exploring_the_Brain_Activity_Related_to_Missing_Penalty_Kicks_An_fNIRS_Study_/14453556/1",
       "DOI": "10.4121/14453556.v1",
-      "Version": "1"
+      "Version": "1.0.0"
     }
   ],
   "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.3389/fcomp.2021.661466).",
@@ -40,5 +39,5 @@
     "European Regional Development Fund",
     "Nederlandse Organisatie voor Wetenschappelijk Onderzoek"
   ],
-  "Version": "1.0.1"
+  "Version": "1.0.3"
 }
