@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Data underlying the publication \"Exploring the Brain Activity Related to Missing Penalty Kicks: An fNIRS Study\"",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 22 participants performing a soccer penalty kick task, converted to BIDS-NIRS (SNIRF) format. It provides oxygenated and deoxygenated haemoglobin concentration changes from 18 source-detector channels sampled at 10 Hz across up to three rounds per participant. The data support investigation of brain activity related to missing penalty kicks in experienced and inexperienced soccer players.",
-  "methods_description": "fNIRS was recorded with an Artinis Brite 24 device at 10 Hz (wavelengths 760 and 850 nm) using 18 transmitter-receiver channels. Data were exported from OxySoft as HbO/HbR concentration changes in micromolar, and the associated paper reports a fifth-order Butterworth bandpass filter (0.02-0.5 Hz). Participants performed penalty kicks over three rounds, with event markers recorded.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 22 participants performing a soccer penalty-kick task, investigating brain activity related to missing penalty kicks. It includes oxygenated and deoxygenated haemoglobin concentration changes from 18 source-detector channels recorded at 10 Hz with an Artinis Brite 24 system. It is a BIDS-NIRS (SNIRF) derivative conversion of the original 4TU data release.",
+  "methods_description": "fNIRS was recorded with an Artinis Brite 24 device (18 transmitter-receiver channels, wavelengths 760 and 850 nm, 10 Hz sampling) and exported from OxySoft as HbO/HbR concentration tables over up to three rounds per participant. The associated paper describes a fifth-order Butterworth bandpass filter (0.02-0.5 Hz). The conversion to SNIRF left the released values unchanged.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -21,10 +21,10 @@
       "term": "soccer"
     },
     {
-      "term": "hemoglobin"
+      "term": "sport anxiety"
     },
     {
-      "term": "sport anxiety"
+      "term": "hemoglobin"
     },
     {
       "term": "BIDS-NIRS"
@@ -80,5 +80,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "4ae23bfb1fc0b072c037c82924456bd4bf0d1f4d52de7ea9d8d3618779140bb8"
+  "source_hash": "21709f57ea80b4c344e1735390921eede226cce8213b8ba7bebe6cf5d65732ce"
 }
