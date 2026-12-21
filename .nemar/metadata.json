@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Data underlying the publication \"Exploring the Brain Activity Related to Missing Penalty Kicks: An fNIRS Study\"",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 22 soccer players, both experienced and inexperienced, taking penalty kicks. It was collected to explore the brain activity related to missing penalty kicks. The release provides oxygenated and deoxygenated haemoglobin concentration changes from 18 source-detector channels sampled at 10 Hz with an Artinis Brite 24. This BIDS-NIRS derivative converts the original 4TU.ResearchData release to SNIRF.",
-  "methods_description": "fNIRS signals were recorded with an Artinis Brite 24 system at 10 Hz (wavelengths 760 and 850 nm), with 18 transmitter-receiver channels and HbO/HbR concentration changes exported from OxySoft. Participants performed penalty kicks over up to three rounds. The original paper applied a fifth-order Butterworth bandpass filter (0.02-0.5 Hz).",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 22 participants performing a soccer penalty kick task, converted to BIDS-NIRS (SNIRF) format. It provides oxygenated and deoxygenated haemoglobin concentration changes from 18 source-detector channels sampled at 10 Hz across up to three rounds per participant. The data support investigation of brain activity related to missing penalty kicks in experienced and inexperienced soccer players.",
+  "methods_description": "fNIRS was recorded with an Artinis Brite 24 device at 10 Hz (wavelengths 760 and 850 nm) using 18 transmitter-receiver channels. Data were exported from OxySoft as HbO/HbR concentration changes in micromolar, and the associated paper reports a fifth-order Butterworth bandpass filter (0.02-0.5 Hz). Participants performed penalty kicks over three rounds, with event markers recorded.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -27,7 +27,7 @@
       "term": "sport anxiety"
     },
     {
-      "term": "near-infrared spectroscopy"
+      "term": "BIDS-NIRS"
     }
   ],
   "related_identifiers": [
@@ -80,5 +80,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "466cc21cd0cf1c8c2896fad1ce883e25a6ec065d9c8f108a796e65eaa14fbae8"
+  "source_hash": "4ae23bfb1fc0b072c037c82924456bd4bf0d1f4d52de7ea9d8d3618779140bb8"
 }
