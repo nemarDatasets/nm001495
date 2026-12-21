@@ -1,7 +1,11 @@
+1.0.5	2026-12-21
+	- Fix GeneratedBy[0].Description wording in dataset_description.json (remove copy-paste artifacts and cite Slutter et al., 2021, doi:10.3389/fcomp.2021.661466); reconcile README.md and participants.json with disk (uM units in *_channels.tsv, PerformanceData.xlsx source for sex/soccer_experience, sequential sub-01..sub-22 subject labels, and complete untruncated paper summary); remove private reference from 1.0.3 entry and bump Version to 1.0.5.
+
 1.0.4	2026-12-20
 	- Add the official NEMAR CC0-1.0 LICENSE file; state 36 channels per SNIRF recording (18 source-detector pairs x HbO/HbR) in the README; add a directory layout section; document derivatives/neuralreport/; fix the "from from", "preserving BIDS structure" and "conversion is preserving" phrasing; remove the empty README heading; remove the private converter repo path and commit hash from GeneratedBy; bump Version to 1.0.4.
+
 1.0.3	2026-12-20
-	- Remove absent MATCH.md and sourcedata/paper/*.txt references, remove empty README heading, remove private nm000915 CodeURL/Version from GeneratedBy, and pin SourceDatasets[0].Version.
+	- Remove absent documentation and paper text references, remove empty README heading, remove private repository CodeURL/Version from GeneratedBy, and pin SourceDatasets[0].Version (version number bumped from 1.0.1 to 1.0.3).
 
 1.0.1	2026-12-16
 	- Proactive QC metadata & LICENSE/README hygiene.

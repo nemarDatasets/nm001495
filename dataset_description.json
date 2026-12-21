@@ -15,7 +15,7 @@
   "GeneratedBy": [
     {
       "Name": "Depositor processing (as released)",
-      "Description": "The release holds oxygenated haemoglobin (HbO) and deoxygenated haemoglobin (HbR) concentration changes and no measured light intensities; this copy converts the released values unchanged. The associated paper (text copy in the associated paper) says: \"Signal Pre-processing The acquired fNIRS signals were \ufb01rst preprocessed by applying a \ufb01fth-order Butterworth bandpass \ufb01lter between 0.02 and 0.5 H z to get rid of physiological noises and drift in optical data (Kamran et al., 2018).\" Whether further processing steps described in the paper (for example filtering, detrending or motion correction) were applied to the released files is not stated by the source, unless noted elsewhere in this README. Source format as read by the converter: signal tables."
+      "Description": "The release holds oxygenated haemoglobin (HbO) and deoxygenated haemoglobin (HbR) concentration changes and no measured light intensities; this copy converts the released values unchanged. The associated paper (Slutter et al., 2021, Frontiers in Computer Science, doi:10.3389/fcomp.2021.661466) says: \"Signal Pre-processing The acquired fNIRS signals were first preprocessed by applying a fifth-order Butterworth bandpass filter between 0.02 and 0.5 Hz to get rid of physiological noises and drift in optical data (Kamran et al., 2018).\" Whether further processing steps described in the paper (for example filtering, detrending or motion correction) were applied to the released files is not stated by the source repository. Source format as read by the converter: signal tables."
     },
     {
       "Name": "fnirs_bids converter",
@@ -38,5 +38,5 @@
     "European Regional Development Fund",
     "Nederlandse Organisatie voor Wetenschappelijk Onderzoek"
   ],
-  "Version": "1.0.4"
+  "Version": "1.0.5"
 }
