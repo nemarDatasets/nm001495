@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001495-blue)](https://doi.org/10.82901/nemar.nm001495)
+
 # Data underlying the publication "Exploring the Brain Activity Related to Missing Penalty Kicks: An fNIRS Study"
 
 ## What this dataset is
