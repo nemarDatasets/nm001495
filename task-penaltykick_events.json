@@ -32,7 +32,7 @@
       "S5": "stop after penalty kick 5"
     }
   },
-  "value": {
+  "amplitude": {
     "Description": "Stimulus amplitude / marker value as stored in the source file"
   }
 }
