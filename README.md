@@ -23,7 +23,7 @@ Thammasan, Nattapong, Poel, Mannes. "Data underlying the publication "Exploring 
 - Creators (repository metadata): Thammasan, Nattapong; Poel, Mannes
 - Publication year: 2021
 - Licence stated by the source: CC0-1.0
-- Associated paper: doi:10.3389/fcomp.2021.661466 (Exploring the Brain Activity Related to Missing Penalty Kicks: An fNIRS Study) [repository metadata (unknown)]
+- Associated paper: doi:10.3389/fcomp.2021.661466 (Exploring the Brain Activity Related to Missing Penalty Kicks: An fNIRS Study)
 
 
 ## Licence and ethics status (2026-12-01)
