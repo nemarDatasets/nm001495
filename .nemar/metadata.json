@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Data underlying the publication \"Exploring the Brain Activity Related to Missing Penalty Kicks: An fNIRS Study\"",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 22 participants performing a soccer penalty-kick task, investigating brain activity related to missing penalty kicks. It includes oxygenated and deoxygenated haemoglobin concentration changes from 18 source-detector channels recorded at 10 Hz with an Artinis Brite 24 system. It is a BIDS-NIRS (SNIRF) derivative conversion of the original 4TU data release.",
-  "methods_description": "fNIRS was recorded with an Artinis Brite 24 device (18 transmitter-receiver channels, wavelengths 760 and 850 nm, 10 Hz sampling) and exported from OxySoft as HbO/HbR concentration tables over up to three rounds per participant. The associated paper describes a fifth-order Butterworth bandpass filter (0.02-0.5 Hz). The conversion to SNIRF left the released values unchanged.",
+  "description": "A BIDS-NIRS conversion of an fNIRS dataset recorded while 22 soccer players took penalty kicks, supporting a study of the brain activity associated with missed penalties. It contains 65 recordings of oxygenated and deoxygenated haemoglobin concentration changes from 18 source-detector channels, sampled at 10 Hz with an Artinis Brite 24. Values are those of the original 4TU.ResearchData release, converted unchanged to SNIRF.",
+  "methods_description": "Haemodynamic responses were recorded with an Artinis Brite 24 fNIRS system at 10 Hz, using 18 transmitter-receiver channels and wavelengths of 760 and 850 nm. Each participant performed up to three rounds of penalty kicks. The depositors exported HbO and HbR concentration changes from OxySoft as CSV files. These were converted to SNIRF without filtering, resampling or rescaling.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -21,13 +21,13 @@
       "term": "soccer"
     },
     {
-      "term": "sport anxiety"
-    },
-    {
       "term": "hemoglobin"
     },
     {
-      "term": "BIDS-NIRS"
+      "term": "sport anxiety"
+    },
+    {
+      "term": "prefrontal cortex"
     }
   ],
   "related_identifiers": [
@@ -80,5 +80,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "21709f57ea80b4c344e1735390921eede226cce8213b8ba7bebe6cf5d65732ce"
+  "source_hash": "f36e57a4cbb002d61a28bfa181826a69a2a22eb922a812e1ce072ce5ad4acd2b"
 }
